@@ -4,6 +4,11 @@ Changes to paddleboard.dev that a visitor would notice, newest first. The site
 has no versions of its own, so entries are dated by the day they went live.
 Why each change was made lives in [RECAPS.md](RECAPS.md).
 
+## 2026-12-27
+
+### Changed
+- The home page, footer and search listing now show the current release, v0.4.0, instead of v0.3.1.
+
 ## 2026-11-02
 
 ### Changed
