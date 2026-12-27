@@ -2,6 +2,14 @@
 
 Running log of completed work on the PaddleBoard marketing site, newest first. Each `## YYYY-MM-DD` groups a day; each `### ` is one coherent unit of work.
 
+## 2026-12-27
+
+### Current release set to v0.4.0 (#59)
+- `params.version` in `hugo.toml` still said v0.3.1 two weeks after v0.4.0 shipped, so the home page eyebrow, the footer release link and `softwareVersion` in the structured data were stale. Found while checking Search Console. #59 bumps it; merged as `09cf183`, the deploy run started on its own and the live page shows v0.4.0.
+- **Kept on purpose:** `params.beta.version` and /beta's "Current as of 0.3.1" known issues. Bumping the beta version would label a 0.3.1 list as 0.4.0; the list needs Jay's review for 0.4.0 first.
+- **Search Console, no change needed:** `docs.paddleboard.dev/introduction.html` is reported as "Alternate page with proper canonical tag" because mdBook writes the intro twice and that copy canonicalizes to `/`. `index.xml` is "Crawled - currently not indexed" because it's the RSS feed, which Google never indexes; GitHub Pages can't send `noindex`, and dropping the feed would cost RSS readers.
+- **Follow-up:** the version param still needs a bump by hand on each release.
+
 ## 2026-11-02
 
 ### /beta marked current as of 0.3.1 (#57)
